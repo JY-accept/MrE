@@ -51,7 +51,7 @@ python scripts/run_toy.py --config configs/mre_toy.yaml
 
 This builds a tiny MrE stack (`L=4`, `d=128`, `m=2`, `N=4`, `K=2`), runs both training stages on synthetic multimodal-like tensors, and reports `accuracy`, `samples/s`, and `skip_rate`, so you can verify that every component works end-to-end in a few minutes on CPU or a single GPU.
 
-### 2. Train MrE on a real LLaVA-V1.5-7B / Qwen2.5-VL-7B / DeepSeek-VL-7B backbone
+### 2. Train MrE on LLaVA-V1.5-7B / Qwen2.5-VL-7B / DeepSeek-VL-7B backbone
 
 ```bash
 # Stage 1 — teacher fine-tuning (only the FFNs of the backbone are unfrozen)
